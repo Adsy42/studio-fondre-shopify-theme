@@ -1,0 +1,10 @@
+{
+  "marketplaces": [
+    {
+      "source": "Shopify/shopify-ai-toolkit"
+    }
+  ],
+  "enabledPlugins": {
+    "shopify-plugin@shopify-plugin": true
+  }
+}
